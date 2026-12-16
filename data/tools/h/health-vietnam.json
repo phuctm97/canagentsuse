@@ -1,0 +1,72 @@
+{
+  "slug": "health-vietnam",
+  "name": "Health Vietnam",
+  "tagline": "Zero-auth Remote MCP server, 37 clinical calculators, and 5 SKILL.md agent skills across 8 languages.",
+  "websiteUrl": "https://healthvietnam.com/en/tools",
+  "docsUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "githubUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "shortDescription": "Health Vietnam is a CC BY 4.0 clinical knowledge base and calculator suite offering 41 browser-local health tools (37 callable via zero-auth Remote MCP and stateless JSON API) and 5 installable SKILL.md skills.",
+  "agentSummary": "Agents can connect directly to the unauthenticated Streamable HTTP MCP endpoint at https://healthvietnam.com/mcp or install the 5 SKILL.md clinical/nutrition packages to run 37 validated calculators and query multilingual evidence-based guides.",
+  "bestFor": "AI health assistants, clinical/nutrition calculation workflows (BMI/TDEE, AHA PREVENT 2024, CKD-EPI 2021 eGFR, HbA1c), and multilingual medical topic lookup across 8 languages.",
+  "cautionNotes": "Key limitations: All tools and medical guides are strictly informational and non-diagnostic. Do not send identifiable personal health information (PHI) to public endpoints; clinical decisions require a licensed healthcare professional.",
+  "pricingSummary": "100% free and open access under CC BY 4.0 with no paid tiers or API keys required.",
+  "authModel": "Zero authentication required for public read-only Streamable HTTP MCP and web calculators (subject to standard rate limiting).",
+  "accountCreation": "No account creation or registration required.",
+  "browserSupport": "All 41 interactive clinical calculators and screeners run in modern browsers without sign-in across 8 live site languages (plus 7 reference locales).",
+  "mcpServer": "https://healthvietnam.com/mcp",
+  "launchSignals": {
+    "adoptionTier": "early-tool",
+    "ecosystemImportance": "niche",
+    "githubStars": 2,
+    "packageDownloadsMonthly": null,
+    "maturity": "active",
+    "distribution": "none",
+    "evidenceUrl": "https://github.com/healthvietnam/healthvietnam.com"
+  },
+  "categorySlugs": [
+    "selfhosted-health-and-fitness",
+    "search-rag"
+  ],
+  "useCaseSlugs": [
+    "extract-web-data",
+    "inspect-open-source"
+  ],
+  "capabilities": [
+    {
+      "slug": "mcp",
+      "supportLevel": "native",
+      "detail": "Zero-auth Streamable HTTP JSON-RPC 2.0 MCP server at https://healthvietnam.com/mcp exposing search_medical_guides, calculate_health_metric (37 tools), get_clinical_methodology, list_health_topics, and get_medical_knowledge_graph.",
+      "evidenceUrl": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md"
+    },
+    {
+      "slug": "api",
+      "supportLevel": "native",
+      "detail": "Stateless JSON tool catalog and Remote MCP execution for 37 clinical calculators and screeners without API keys.",
+      "evidenceUrl": "https://github.com/healthvietnam/healthvietnam.com/blob/main/HEALTH-CALCULATORS.md"
+    },
+    {
+      "slug": "browser",
+      "supportLevel": "strong",
+      "detail": "41 browser-local clinical calculators and screeners plus a 28-specialty knowledge directory accessible with zero login.",
+      "evidenceUrl": "https://github.com/healthvietnam/healthvietnam.com/blob/main/HEALTH-CALCULATORS.md"
+    },
+    {
+      "slug": "account-creation",
+      "supportLevel": "native",
+      "detail": "No account creation or API key is required for the browser tools, Remote MCP server, or GitHub skills.",
+      "evidenceUrl": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md"
+    },
+    {
+      "slug": "pricing-clarity",
+      "supportLevel": "strong",
+      "detail": "Open-access CC BY 4.0 repository and free public tools with no commercial paywalls or subscription tiers.",
+      "evidenceUrl": "https://github.com/healthvietnam/healthvietnam.com"
+    },
+    {
+      "slug": "docs-quality",
+      "supportLevel": "strong",
+      "detail": "Repository includes client configs for Claude Code, Cursor, VS Code, Claude Desktop, 5 SKILL.md workflows, and formula citations.",
+      "evidenceUrl": "https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/README.md"
+    }
+  ]
+}
